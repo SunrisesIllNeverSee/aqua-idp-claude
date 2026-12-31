@@ -1,5 +1,7 @@
 # AQUA IDP for Claude
 
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/SunrisesIllNeverSee/aqua-idp-claude?utm_source=badge)
+
 Stop rewriting the same application answers. AQUA IDP archives every application you give it, indexes its questions, reuses answers you have already approved, and prepares a complete Markdown draft for your review. It works for funding, accelerators, jobs, college, and grants.
 
 Published by Ello Cello LLC · [aquaidp.xyz](https://aquaidp.xyz) · [Privacy](https://aquaidp.xyz/privacy) · [Terms](https://aquaidp.xyz/terms) · [Support](https://aquaidp.xyz/support)
@@ -53,6 +55,13 @@ Don't put passwords, API keys, payment-card data, government IDs, or health info
 
 ```
 python3 -m pytest -q tests
+```
+
+Performance benchmarks (made-up data, temporary folders) run in CI with [CodSpeed](.github/workflows/codspeed.yml):
+
+```
+python3 -m pip install -r benchmarks/requirements.txt
+python3 -m pytest benchmarks --codspeed
 ```
 
 ## License
